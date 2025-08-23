@@ -1,0 +1,25 @@
+body{
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2%;
+}
+
+.item{
+  background-color: blue;
+  border-radius: 8px;
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: 200px 200px 200px 200px;
+  grid-template-rows: 200px 80px 20px 164px 200px;
+  gap: 1em;
+  grid-template-areas: 
+  "item-1 item-2 item-2 item-3"
+  "item-1 item-2 item-2 item-3"
+  "item-1 item-4 item-5 item-3"
+  "item-6 item-4 item-5 item-3"
+  "item-6 item-7 item-8 item-8"; 
+}
